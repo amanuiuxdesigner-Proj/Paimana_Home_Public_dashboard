@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PAIMANA – Infrastructure &amp; Project Monitoring | MoSPI, Government of India</title>
+<meta name="description" content="PAIMANA: monitoring of Central Sector infrastructure projects costing ₹150 crore and above, by the Infrastructure & Project Monitoring Division, MoSPI.">
+<link rel="icon" href="assets/img/logo-paimana.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/css/paimana.css">
+<link rel="stylesheet" href="assets/css/home.css">
+</head>
+<body data-page="home">
+<div id="site-top"></div>
+
+<main id="main" tabindex="-1">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <svg class="hero-art" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <g fill="none" stroke="#fff" stroke-opacity=".10" stroke-width="2">
+        <path d="M0 430 Q 360 330 720 430 T 1440 430"/>
+        <path d="M0 460h1440"/>
+        <!-- bridge -->
+        <path d="M720 430 L 880 300 L 1040 430"/><path d="M880 300v160"/>
+        <path d="M760 430 L880 330 M800 430 L880 360 M840 430 L880 390 M1000 430 L880 330 M960 430 L880 360 M920 430 L880 390"/>
+        <!-- towers -->
+        <path d="M1120 460V250h50v210M1135 280h20M1135 310h20M1135 340h20M1135 370h20M1135 400h20"/>
+        <path d="M1190 460V300h70v160M1205 330h40M1205 360h40M1205 390h40M1205 420h40"/>
+        <!-- turbine -->
+        <path d="M1330 460V280"/><circle cx="1330" cy="276" r="5"/><path d="M1330 276 L1330 200 M1330 276 L1396 314 M1330 276 L1264 314"/>
+        <!-- pylon -->
+        <path d="M560 460 L590 300 L620 460 M570 400h40M578 350h24M548 320h84M556 340h68"/>
+        <!-- rail -->
+        <path d="M0 490h1440M0 500h1440" stroke-dasharray="6 10"/>
+      </g>
+    </svg>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="pill pill-light"><span class="dot" aria-hidden="true"></span>Flash Report · October 2026 published</span>
+        <h1 id="heroTitle">Tracking India’s infrastructure, <span>project by project.</span></h1>
+        <p class="lead">PAIMANA monitors every Central Sector infrastructure project costing <strong>₹150 crore and above</strong> — time, cost and physical progress — reported by line ministries and published monthly by MoSPI.</p>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="public-dashboard.html">Explore the Public Dashboard
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-outline-light" id="heroFlash" href="project-monitoring.html">Latest Flash Report (PDF)</a>
+        </div>
+      </div>
+
+      <div class="glance card" aria-labelledby="glanceTitle">
+        <div class="glance-head">
+          <h2 id="glanceTitle">Portfolio at a glance</h2>
+          <span class="muted">All ministries · as of October 2026</span>
+        </div>
+        <dl class="glance-grid">
+          <div class="g-big"><dt>Projects under monitoring</dt><dd class="num" id="gCount">1,862</dd></div>
+          <div><dt>Original cost</dt><dd class="num">₹34,82,840<small> cr</small></dd></div>
+          <div><dt>Latest revised cost</dt><dd class="num">₹38,11,292<small> cr</small></dd><span class="delta up">+9.4% over original</span></div>
+          <div class="g-wide">
+            <dt>Cumulative expenditure</dt><dd class="num">₹17,86,757<small> cr</small></dd>
+            <div class="meter" role="img" aria-label="46.9% of latest revised cost spent"><i style="width:46.9%"></i></div>
+            <span class="muted">46.9% of latest revised cost spent</span>
+          </div>
+          <div><dt>Completed this month</dt><dd class="num">0</dd></div>
+          <div><dt>Newly added this month</dt><dd class="num">0</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ QUICK ACCESS ============ -->
+  <section class="quick wrap" aria-label="Quick access">
+    <a class="quick-card" href="project-monitoring.html">
+      <span class="qi qi-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></span>
+      <span><strong>Project Monitoring</strong><small>Monthly Flash &amp; Quarterly Reports</small></span>
+    </a>
+    <a class="quick-card" href="performance-monitoring.html">
+      <span class="qi qi-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></span>
+      <span><strong>Performance Monitoring</strong><small>Infrastructure sector review reports</small></span>
+    </a>
+    <a class="quick-card" href="public-dashboard.html">
+      <span class="qi qi-saffron"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg></span>
+      <span><strong>Public Dashboard</strong><small>Interactive portfolio analytics</small></span>
+    </a>
+    <a class="quick-card" href="https://paimana-crip.mospi.gov.in/">
+      <span class="qi qi-navy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+      <span><strong>Add / Update Project</strong><small>For project implementing agencies</small></span>
+    </a>
+  </section>
+
+  <!-- ============ EXPLORE BY MINISTRY / SECTOR ============ -->
+  <section class="section" aria-labelledby="exploreTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Explore the portfolio</div>
+          <h2 id="exploreTitle">Explore by ministry or sector</h2>
+          <p>Pick a ministry or sector to see what its projects cost, how much has been spent and how many are running late. Figures are for October 2026.</p>
+        </div>
+      </div>
+
+      <div class="xp card">
+        <aside class="xp-side" aria-label="Choose a ministry or sector">
+          <div class="xp-tools">
+            <div class="xp-switch" role="radiogroup" aria-label="Group projects by">
+              <button type="button" role="radio" data-by="ministry" aria-checked="true">Ministries <span class="xp-n" id="xpNMin"></span></button>
+              <button type="button" role="radio" data-by="sector" aria-checked="false">Sectors <span class="xp-n" id="xpNSec"></span></button>
+            </div>
+            <div class="xp-row">
+              <label class="xp-search">
+                <span class="sr-only">Search the list</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                <input type="search" id="xpQ" placeholder="Search ministries" autocomplete="off">
+              </label>
+              <label class="xp-sort">
+                <span>Rank by</span>
+                <select id="xpSort">
+                  <option value="count">Number of projects</option>
+                  <option value="rev">Revised cost</option>
+                  <option value="late">Share running late</option>
+                  <option value="esc">Cost increase over original</option>
+                </select>
+              </label>
+            </div>
+          </div>
+          <div class="xp-list" role="listbox" id="exList" aria-label="Ministries"></div>
+          <p class="xp-empty" id="xpEmpty" hidden>No match. Try a shorter word, such as “rail” or “power”.</p>
+        </aside>
+        <div class="xp-detail" id="exDetail" aria-live="polite"></div>
+      </div>
+      <p class="sample-note"><span class="pill pill-sample" hidden>Prototype</span>Totals for all ministries, MoRTH and Ministry of Mines match the published October 2026 figures; other ministry and sector breakdowns use sample data until connected to the PAIMANA API.</p>
+    </div>
+  </section>
+
+  <!-- ============ STATE MAP ============ -->
+  <section class="section alt" aria-labelledby="stateTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Across India</div>
+          <h2 id="stateTitle">State-wise projects</h2>
+          <p>Darker States have more projects. Hover or select a State to see its figures.</p>
+        </div>
+      </div>
+      <div class="state-wrap">
+        <div class="card map-card">
+          <svg id="homeMap" role="img" aria-label="Map of India shaded by number of projects per State"></svg>
+          <div class="legend" id="homeLegend"></div>
+        </div>
+        <div class="card state-panel" id="statePanel" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HIGH VALUE PROJECTS ============ -->
+  <section class="section" aria-labelledby="hvTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Flagship</div>
+          <h2 id="hvTitle">High-value projects by sector</h2>
+          <p>The largest project in each infrastructure sector, with its latest physical progress.</p>
+        </div>
+        <div class="hv-nav">
+          <button type="button" class="icon-btn" id="hvPrev" aria-label="Previous projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+          <button type="button" class="icon-btn" id="hvNext" aria-label="Next projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+        </div>
+      </div>
+      <div class="hv-track" id="hvTrack" tabindex="0" aria-label="High-value projects, scrollable list"></div>
+    </div>
+  </section>
+
+  <!-- ============ PUBLICATIONS / WHAT'S NEW ============ -->
+  <section class="section alt" aria-labelledby="pubTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Publications</div>
+          <h2 id="pubTitle">Latest reports &amp; what’s new</h2>
+        </div>
+      </div>
+      <div class="pub-grid">
+        <article class="card pub-feature">
+          <span class="badge badge-soft">Project Monitoring</span>
+          <h3>Monthly Flash Report</h3>
+          <p class="muted">Status of all Central Sector projects of ₹150 crore and above — cost, time overrun and progress.</p>
+          <div class="pub-latest" id="pubFlash"></div>
+          <a class="link-arrow" href="project-monitoring.html">All Project Monitoring reports <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </article>
+        <article class="card pub-feature">
+          <span class="badge badge-soft">Performance Monitoring</span>
+          <h3>Monthly Review Report</h3>
+          <p class="muted">Performance of key infrastructure sectors against annual targets — power, coal, roads, railways, ports and more.</p>
+          <div class="pub-latest" id="pubPerf"></div>
+          <a class="link-arrow" href="performance-monitoring.html">All Performance Monitoring reports <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </article>
+        <article class="card whats-new">
+          <h3>What’s new</h3>
+          <ul id="whatsNew"></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section class="section" aria-labelledby="howTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">About PAIMANA</div>
+          <h2 id="howTitle">How projects are monitored</h2>
+          <p>PAIMANA is MoSPI’s online system for monitoring Central Sector infrastructure projects. Data flows from the agencies executing projects to published reports every month.</p>
+        </div>
+      </div>
+      <ol class="steps">
+        <li><span class="step-n">1</span><h3>Agencies report</h3><p>Project implementing agencies add new projects and update cost, schedule and progress on PAIMANA each month.</p></li>
+        <li><span class="step-n">2</span><h3>Ministries verify</h3><p>Line ministries and departments review their portfolio and confirm the data submitted by their agencies.</p></li>
+        <li><span class="step-n">3</span><h3>IPMD analyses</h3><p>The Infrastructure &amp; Project Monitoring Division checks data quality and flags time and cost overruns.</p></li>
+        <li><span class="step-n">4</span><h3>Published monthly</h3><p>Findings are released as the Flash Report, Quarterly Report and on this Public Dashboard.</p></li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="assets/js/common.js"></script>
+<script src="assets/js/reports.js"></script>
+<script src="assets/js/india-map.js"></script>
+<script src="assets/js/map.js"></script>
+<script src="assets/js/portfolio-data.js"></script>
+<script src="assets/js/sector-icons.js"></script>
+<script src="assets/js/high-value.js"></script>
+<script src="assets/js/home.js"></script>
+</body>
+</html>

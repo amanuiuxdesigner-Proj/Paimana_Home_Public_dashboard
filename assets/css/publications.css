@@ -1,0 +1,60 @@
+/* Publications pages (Project Monitoring, Performance Monitoring) */
+.pub-layout{display:grid;grid-template-columns:1fr 320px;gap:24px;align-items:start;position:relative}
+.pub-main{overflow:hidden}
+.pub-tabs{display:flex;gap:4px;padding:8px 8px 0;border-bottom:1px solid var(--line);background:var(--surface);overflow-x:auto;scrollbar-width:none}
+.pub-tabs::-webkit-scrollbar{display:none}
+.pub-tabs button{white-space:nowrap;flex:none;border:0;background:none;padding:12px 18px;font-weight:600;font-size:.9375rem;color:var(--ink-2);cursor:pointer;border-bottom:3px solid transparent;display:inline-flex;gap:8px;align-items:center}
+.pub-tabs button[aria-selected="true"]{color:var(--brand);border-bottom-color:var(--saffron)}
+:root[data-theme="dark"] .pub-tabs button[aria-selected="true"]{color:var(--ink)}
+.pub-tabs .ct{background:var(--surface-2);border:1px solid var(--line);border-radius:999px;font-size:.6875rem;padding:1px 8px;color:var(--ink-3)}
+.pub-filters{display:grid;grid-template-columns:180px 180px 1fr auto;gap:12px;padding:16px;align-items:end;border-bottom:1px solid var(--line)}
+.pub-filters .btn{height:40px}
+.result-meta{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;font-size:.8125rem;color:var(--ink-3);gap:12px;flex-wrap:wrap}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{display:inline-flex;align-items:center;gap:6px;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:3px 6px 3px 10px;font-size:.75rem;font-weight:600}
+.chip button{all:unset;cursor:pointer;width:18px;height:18px;display:grid;place-items:center;border-radius:50%}
+.chip button:hover{background:rgba(0,0,0,.08)}
+.rep-title{display:flex;align-items:center;gap:12px}
+.rep-title .pdf-ic{width:30px;height:36px;border-radius:4px;background:#D93025;color:#fff;font-size:.5625rem;font-weight:800;display:grid;place-items:end center;padding-bottom:4px;flex:none}
+.rep-title strong{display:block;font-size:.875rem}
+.rep-title small{color:var(--ink-3);font-size:.75rem}
+.act{display:inline-flex;gap:6px;justify-content:flex-end}
+.act a{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;border:1px solid var(--line-2);font-size:.75rem;font-weight:600;text-decoration:none;color:var(--brand);background:var(--surface)}
+:root[data-theme="dark"] .act a{color:var(--ink)}
+.act a:hover{border-color:var(--brand);background:var(--accent-soft)}
+.act a.primary{background:var(--brand);color:#fff;border-color:var(--brand)}
+.act svg{width:14px;height:14px}
+.fy-group td{background:var(--surface-2);font-weight:700;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);padding:8px 16px}
+
+.side{display:grid;gap:16px}
+.latest{padding:20px;border-top:4px solid var(--saffron)}
+.latest .lbl{font-size:.6875rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--saffron)}
+.latest h2{font-size:1.25rem;margin:6px 0 4px}
+.latest p{font-size:.8125rem;color:var(--ink-2)}
+.latest .btns{display:grid;gap:8px;margin-top:16px}
+.about{padding:20px}
+.about h3{font-size:1rem;margin-bottom:8px}
+.about p,.about li{font-size:.8125rem;color:var(--ink-2)}
+.about ul{padding-left:18px;margin:8px 0 0;display:grid;gap:6px}
+.archive{padding:16px 20px;display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--ink)}
+.archive:hover{border-color:var(--s1)}
+.archive .ico{width:40px;height:40px;border-radius:10px;background:var(--accent-soft);color:var(--brand);display:grid;place-items:center;flex:none}
+:root[data-theme="dark"] .archive .ico{color:var(--accent)}
+.archive .ico svg{width:20px;height:20px}
+.archive strong{display:block;font-size:.875rem}
+.archive small{color:var(--ink-3);font-size:.75rem}
+
+@media (max-width:1024px){
+  .pub-layout{grid-template-columns:1fr}
+  .side{grid-template-columns:1fr 1fr}
+}
+@media (max-width:700px){
+  .pub-filters{grid-template-columns:1fr 1fr}
+  .pub-filters .field.search{grid-column:1/-1}
+  .side{grid-template-columns:1fr}
+  table.data .hide-sm{display:none}
+  .act a span{display:none}
+}
+
+.link-inline{all:unset;cursor:pointer;color:var(--accent);text-decoration:underline;font-weight:600}
+.link-inline:focus-visible{outline:2px solid var(--focus)}

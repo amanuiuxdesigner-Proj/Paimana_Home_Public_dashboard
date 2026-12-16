@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Public Dashboard – Project Portfolio | PAIMANA, MoSPI</title>
+<meta name="description" content="Public Dashboard of Central Sector infrastructure projects costing ₹150 crore and above: project count, cost, expenditure, physical progress and State-wise distribution.">
+<link rel="icon" href="assets/img/logo-paimana.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/css/paimana.css">
+<link rel="stylesheet" href="assets/css/dashboard.css">
+</head>
+<body data-page="dashboard">
+<div id="site-top"></div>
+
+<main id="main" tabindex="-1" class="dash">
+  <div class="dash-wrap">
+
+    <header class="dash-head">
+      <div>
+        <nav class="dcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / Dashboard / <span aria-current="page">Public Dashboard</span></nav>
+        <h1>Public Dashboard <span class="asof" id="asOf">(as of October 2026)</span></h1>
+      </div>
+    </header>
+
+    <section class="card toolbar" aria-label="Filters">
+      <div class="filters">
+        <div class="field"><label for="fSector">Sector</label><select id="fSector" class="select"></select></div>
+        <div class="field"><label for="fMinistry">Ministry / Department</label><select id="fMinistry" class="select"></select></div>
+        <div class="field"><label for="fState">States / UTs</label><select id="fState" class="select"></select></div>
+        <div class="field"><label for="fCost">Project Cost (in cr)</label><select id="fCost" class="select">
+          <option value="">All</option><option value="1">&gt;500</option><option value="2">&lt;=500</option></select></div>
+        <div class="field"><label for="fMonth">Month &amp; Year</label><select id="fMonth" class="select"></select></div>
+      </div>
+      <div class="scope-line"><span id="scopeCount" aria-live="polite"></span><span class="chips" id="activeChips"></span><button type="button" class="link-btn" id="resetBtn" hidden>Clear all filters</button></div>
+    </section>
+
+    <section class="dgrid" id="overview" aria-busy="true">
+      <div class="kpi-row" id="kpis"></div>
+
+      <article class="card panel" id="p-sector">
+        <div class="ph"><div><h2>Sector-wise Distribution</h2><p id="sectorSub">Sectors ranked by number of projects</p></div><div class="ph-tools"><div class="exp" role="group" aria-label="Download"><button type="button" class="exp-btn" data-export="sector" data-fmt="csv" title="Download CSV">CSV</button><button type="button" class="exp-btn" data-export="sector" data-fmt="xlsx" title="Download Excel">Excel</button></div><div class="seg seg-sm" role="group" aria-label="Show as" data-toggle="sector"><button type="button" aria-pressed="true" data-v="chart">Charts</button><button type="button" aria-pressed="false" data-v="table">Data</button></div></div></div>
+        <div class="pb"><div class="mseg" role="radiogroup" aria-label="Rank sectors by" id="sectorMetric"><button type="button" role="radio" aria-checked="true" data-m="count">Projects</button><button type="button" role="radio" aria-checked="false" data-m="orig">Original cost</button><button type="button" role="radio" aria-checked="false" data-m="rev">Revised cost</button><button type="button" role="radio" aria-checked="false" data-m="exp">Expenditure</button></div><div class="chart-box rank-box"><canvas id="cSector" role="img" aria-label="Bar chart of sectors ranked by number of projects"></canvas></div><div class="tbl" hidden></div></div>
+      </article>
+      <article class="card panel" id="p-cost">
+        <div class="ph"><div><h2>Cost Overview</h2><p>What the portfolio now costs, and how much of it has been spent (₹ crore)</p></div><div class="ph-tools"><div class="exp" role="group" aria-label="Download"><button type="button" class="exp-btn" data-export="cost" data-fmt="csv" title="Download CSV">CSV</button><button type="button" class="exp-btn" data-export="cost" data-fmt="xlsx" title="Download Excel">Excel</button></div><div class="seg seg-sm" role="group" aria-label="Show as" data-toggle="cost"><button type="button" aria-pressed="true" data-v="chart">Charts</button><button type="button" aria-pressed="false" data-v="table">Data</button></div></div></div>
+        <div class="pb"><div class="chart-box cost-box"><canvas id="cCost" role="img" aria-label="Stacked bars of total revised cost and spending"></canvas></div><div class="cost-legend" id="costLegend"></div><div class="tbl" hidden></div></div>
+      </article>
+      <article class="card panel" id="p-progress">
+        <div class="ph"><div><h2>Physical Progress <span class="unit">[Project Count]</span></h2><p>Projects by physical progress (%)</p></div><div class="ph-tools"><div class="exp" role="group" aria-label="Download"><button type="button" class="exp-btn" data-export="progress" data-fmt="csv" title="Download CSV">CSV</button><button type="button" class="exp-btn" data-export="progress" data-fmt="xlsx" title="Download Excel">Excel</button></div><div class="seg seg-sm" role="group" aria-label="Show as" data-toggle="progress"><button type="button" aria-pressed="true" data-v="chart">Charts</button><button type="button" aria-pressed="false" data-v="table">Data</button></div></div></div>
+        <div class="pb"><div class="chart-box"><canvas id="cProgress" role="img" aria-label="Bar chart of projects by physical progress"></canvas></div><div class="tbl" hidden></div></div>
+      </article>
+      <article class="card panel" id="p-state">
+        <div class="ph"><div><h2>State-wise Distribution <span class="unit">[Project Count]</span></h2><p>Project count by State / UT. Hover for details, select to filter.</p></div><div class="ph-tools"><div class="exp" role="group" aria-label="Download"><button type="button" class="exp-btn" data-export="state" data-fmt="csv" title="Download CSV">CSV</button><button type="button" class="exp-btn" data-export="state" data-fmt="xlsx" title="Download Excel">Excel</button></div><div class="seg seg-sm" role="group" aria-label="Show as" data-toggle="state"><button type="button" aria-pressed="true" data-v="chart">Map</button><button type="button" aria-pressed="false" data-v="table">Data</button></div></div></div>
+        <div class="pb">
+          <div class="map-layout">
+            <div class="map-box">
+              <svg id="dMap" role="img" aria-label="Map of India shaded by number of projects in each State"></svg>
+              <div class="legend" id="dLegend"></div>
+              <p class="map-tip" id="mapTip" aria-live="polite">Hover a State for details · select to filter</p>
+            </div>
+            <div class="rank-wrap"><ol class="rank" id="stateRank" aria-label="Top 10 States by number of projects"></ol></div>
+          </div>
+          <div class="tbl" hidden></div>
+        </div>
+      </article>
+    </section>
+  </div>
+</main>
+
+<!-- Project Overview (opened from the tiles, as on the live dashboard) -->
+<dialog class="po" id="po" aria-labelledby="poTitle">
+  <div class="po-head">
+    <div><h2 id="poTitle">Project Overview</h2><p class="muted" id="poScope"></p></div>
+    <button type="button" class="po-x" id="poClose" aria-label="Close">×</button>
+  </div>
+  <div class="po-tools">
+    <label class="po-search"><span class="sr-only">Search projects</span><input id="poQ" class="input input-search" type="search" placeholder="Search by project, code, agency, ministry or sector"></label>
+    <div class="po-right">
+      <label class="muted po-size">Show <select id="poSize" class="select"><option>10</option><option selected>25</option><option>50</option><option>100</option></select></label>
+      <div class="exp" role="group" aria-label="Download"><button type="button" class="exp-btn" data-export="projects" data-fmt="csv">CSV</button><button type="button" class="exp-btn" data-export="projects" data-fmt="xlsx">Excel</button></div>
+    </div>
+  </div>
+  <div class="po-table">
+    <table class="data plist"><thead><tr id="poHead"></tr></thead><tbody id="poBody"></tbody></table>
+  </div>
+  <div class="pager"><span id="poInfo"></span><div class="pages" id="poPages"></div></div>
+</dialog>
+
+<div id="site-footer"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/india-map.js"></script>
+<script src="assets/js/map.js"></script>
+<script src="assets/data/live/meta.js"></script>
+<script src="assets/js/dashboard.js"></script>
+</body>
+</html>

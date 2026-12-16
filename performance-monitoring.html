@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Performance Monitoring Reports – Publications | PAIMANA, MoSPI</title>
+<meta name="description" content="Monthly review reports on the performance of key infrastructure sectors against targets.">
+<link rel="icon" href="assets/img/logo-paimana.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/css/paimana.css">
+<link rel="stylesheet" href="assets/css/publications.css">
+</head>
+<body data-page="performance-monitoring" data-kind="performance">
+<div id="site-top"></div>
+
+<main id="main" tabindex="-1">
+  <section class="page-hero">
+    <div class="wrap" style="padding-bottom:40px">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span>Publications</span><span aria-hidden="true">/</span><span aria-current="page">Performance Monitoring</span></nav>
+      <h1>Performance Monitoring</h1>
+      <p class="lead">Monthly review reports on the performance of key infrastructure sectors — power, coal, petroleum, roads, railways, ports, civil aviation, telecom and more — against their annual targets.</p>
+      <div class="hero-meta">
+        <span class="pill pill-light"><span class="dot" aria-hidden="true"></span>Updated monthly</span>
+        <span class="pill pill-light">Published by IPMD, MoSPI</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap section-tight">
+    <div class="pub-layout">
+      <section class="card pub-main" aria-labelledby="listTitle">
+        <h2 id="listTitle" class="sr-only">Reports</h2>
+        <div class="pub-tabs" id="pubTabs" role="tablist" aria-label="Report type"></div>
+        <div class="pub-filters" id="tableTop">
+          <div class="field"><label for="fFy">Financial year</label><select id="fFy" class="select"></select></div>
+          <div class="field"><label for="fPeriod" id="fPeriodLabel">Month</label><select id="fPeriod" class="select"></select></div>
+          <div class="field search"><label for="fQ">Search</label><input id="fQ" class="input input-search" type="search" placeholder="e.g. March 2025"></div>
+          <button type="button" class="btn btn-ghost" id="fReset">Reset</button>
+        </div>
+        <div class="result-meta">
+          <span id="count" aria-live="polite"></span>
+          <div class="chips" id="chips"></div>
+          <label style="display:flex;align-items:center;gap:8px">Show
+            <select id="pageSize" class="select" style="width:auto;min-height:32px;padding:4px 30px 4px 10px">
+              <option>10</option><option>25</option><option>50</option>
+            </select></label>
+        </div>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr>
+              <th class="hide-sm" style="width:56px">S.No.</th>
+              <th id="sortTh" aria-sort="descending"><button type="button" id="sortBtn">Report <span aria-hidden="true">↓</span><span class="sr-only">, sort by date</span></button></th>
+              <th class="hide-sm">Financial year</th>
+              <th class="hide-sm">Month</th>
+              <th class="r">Actions</th>
+            </tr></thead>
+            <tbody id="tbody"></tbody>
+          </table>
+        </div>
+        <div class="pager"><span>Reports open as PDF from the PAIMANA server.</span><div class="pages" id="pages"></div></div>
+      </section>
+
+      <aside class="side" aria-label="Related">
+        <div class="card latest">
+          <div class="lbl">Latest release</div>
+          <h2 id="latestTitle"></h2>
+          <p id="latestFy"></p>
+          <div class="btns">
+            <a class="btn btn-brand" id="latestView" target="_blank" rel="noopener">View report</a>
+            <a class="btn btn-ghost" id="latestDl" download>Download PDF</a>
+          </div>
+        </div>
+        <div class="card about">
+          <h3>About these reports</h3>
+          <ul>
+            <li><strong>Monthly Review Report</strong> — sector-wise production and capacity addition compared with targets and the same period last year.</li>
+            <li>Covers infrastructure sectors including electricity, coal, steel, cement, fertilisers, petroleum, roads, railways, ports, airports and telecom.</li>
+          </ul>
+          <p style="margin-top:10px">Explore the same data interactively on the <a href="public-dashboard.html">Public Dashboard</a>.</p>
+        </div>
+        <a class="card archive" href="https://paimana-proj.mospi.gov.in/ProjectMonitoring/ArchiveProjectPerformance">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="5" rx="1"/><path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8M10 12h4"/></svg></span>
+          <span><strong>Archive reports</strong><small>Performance Monitoring reports from earlier years</small></span>
+        </a>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/reports.js"></script>
+<script src="assets/js/publications.js"></script>
+</body>
+</html>
