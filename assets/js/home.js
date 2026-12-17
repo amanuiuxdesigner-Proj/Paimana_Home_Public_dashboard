@@ -301,7 +301,7 @@
   const DL = '<span class="dl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></span>';
   const yr = (r) => { const [a] = r.fy.split('-'); const m = ['January', 'February', 'March'].includes(r.period); return m ? +a + 1 : +a; };
   const pdf = (r, kind) => `<a class="pdf-row" href="${r.url}" target="_blank" rel="noopener"><span class="pdf-ic">PDF</span><span><strong>${kind} — ${r.period} ${yr(r)}</strong><small>FY ${r.fy} · opens in new tab</small></span>${DL}</a>`;
-  document.getElementById('pubFlash').innerHTML = pdf(R.flash[0], 'Flash Report');
+  document.getElementById('pubFlash').innerHTML = R.flash.slice(0, 5).map((r) => `<li>${pdf(r, 'Flash Report')}</li>`).join('');
   document.getElementById('pubPerf').innerHTML = pdf(R.performance[0], 'Review Report');
   document.getElementById('heroFlash').href = R.flash[0].url;
   document.getElementById('heroFlash').target = '_blank';

@@ -40,7 +40,7 @@
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <span class="pill pill-light"><span class="dot" aria-hidden="true"></span>Flash Report · October 2026 published</span>
-        <h1 id="heroTitle">Tracking India’s infrastructure, <span>project by project.</span></h1>
+        <h1 id="heroTitle">Tracking India’s infrastructure <span>project</span></h1>
         <p class="lead">PAIMANA monitors every Central Sector infrastructure project costing <strong>₹150 crore and above</strong> — time, cost and physical progress — reported by line ministries and published monthly by MoSPI.</p>
         <div class="hero-actions">
           <a class="btn btn-light" href="public-dashboard.html">Explore the Public Dashboard
@@ -160,23 +160,24 @@
           <div class="eyebrow">Publications</div>
           <h2 id="pubTitle">Latest reports &amp; what’s new</h2>
         </div>
+        <a class="link-arrow" href="project-monitoring.html">All Project Monitoring reports <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
-      <div class="pub-grid">
+      <div class="pub-grid pub-single">
         <article class="card pub-feature">
           <span class="badge badge-soft">Project Monitoring</span>
           <h3>Monthly Flash Report</h3>
           <p class="muted">Status of all Central Sector projects of ₹150 crore and above — cost, time overrun and progress.</p>
-          <div class="pub-latest" id="pubFlash"></div>
-          <a class="link-arrow" href="project-monitoring.html">All Project Monitoring reports <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <ul class="pub-latest pub-list" id="pubFlash" aria-label="Latest 5 Monthly Flash Reports"></ul>
         </article>
-        <article class="card pub-feature">
+        <!-- Performance Monitoring and What's new cards hidden for now: remove `hidden` to bring them back -->
+        <article class="card pub-feature" hidden>
           <span class="badge badge-soft">Performance Monitoring</span>
           <h3>Monthly Review Report</h3>
           <p class="muted">Performance of key infrastructure sectors against annual targets — power, coal, roads, railways, ports and more.</p>
           <div class="pub-latest" id="pubPerf"></div>
           <a class="link-arrow" href="performance-monitoring.html">All Performance Monitoring reports <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </article>
-        <article class="card whats-new">
+        <article class="card whats-new" hidden>
           <h3>What’s new</h3>
           <ul id="whatsNew"></ul>
         </article>

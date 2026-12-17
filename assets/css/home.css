@@ -222,6 +222,9 @@
 .pub-feature h3{font-size:1.125rem}
 .pub-feature p{font-size:.875rem}
 .pub-latest{width:100%;margin:6px 0 4px}
+.pub-grid [hidden]{display:none}
+.pub-grid.pub-single{grid-template-columns:1fr}
+.pub-list{list-style:none;padding:0;display:grid;gap:10px}
 .pdf-row{display:flex;align-items:center;gap:12px;padding:12px;border:1px solid var(--line);border-radius:var(--r-sm);text-decoration:none;color:var(--ink);background:var(--surface-2)}
 .pdf-row:hover{border-color:var(--s1)}
 .pdf-ic{width:36px;height:42px;border-radius:4px;background:#D93025;color:#fff;font-size:.625rem;font-weight:800;display:grid;place-items:end center;padding-bottom:6px;flex:none;position:relative}
