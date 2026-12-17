@@ -65,7 +65,6 @@
           <button class="nav-link${inPubs ? ' active' : ''}" type="button" aria-expanded="false" aria-controls="dd-pubs">Publications ${I.chev}</button>
           <div class="dropdown" id="dd-pubs">
             <a href="project-monitoring.html"${cur('project-monitoring')}><span class="ico">${I.doc}</span><span><strong>Project Monitoring</strong><small>Monthly Flash Reports &amp; Quarterly Reports on central sector projects of ₹150 crore and above</small></span></a>
-            <a href="performance-monitoring.html"${cur('performance-monitoring')}><span class="ico">${I.trend}</span><span><strong>Performance Monitoring</strong><small>Monthly review reports on infrastructure sector performance against targets</small></span></a>
           </div>
         </li>
         <li>

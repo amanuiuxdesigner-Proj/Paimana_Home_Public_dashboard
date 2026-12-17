@@ -25,9 +25,10 @@
     return r;
   }) : [];
 
+  const SHOW_QUARTERLY = false; // Quarterly Report tab hidden for now; set to true to bring it back.
   const SETS = kind === 'project'
     ? [{ key: 'flash', label: 'Monthly Flash Report', short: 'Flash Report', rows: R.flash },
-       { key: 'quarterly', label: 'Quarterly Report', short: 'Quarterly Report', rows: R.quarterly },
+       ...(SHOW_QUARTERLY ? [{ key: 'quarterly', label: 'Quarterly Report', short: 'Quarterly Report', rows: R.quarterly }] : []),
        ...(ARCHIVE.length ? [{ key: 'archive', label: 'Archive Reports', short: '', rows: ARCHIVE }] : [])]
     : [{ key: 'performance', label: 'Monthly Review Report', short: 'Review Report', rows: R.performance }];
 

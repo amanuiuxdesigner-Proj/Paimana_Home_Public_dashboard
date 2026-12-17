@@ -70,24 +70,42 @@
     </div>
   </section>
 
-  <!-- ============ QUICK ACCESS ============ -->
-  <section class="quick wrap" aria-label="Quick access">
-    <a class="quick-card" href="project-monitoring.html">
-      <span class="qi qi-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></span>
-      <span><strong>Project Monitoring</strong><small>Monthly Flash &amp; Quarterly Reports</small></span>
-    </a>
-    <a class="quick-card" href="performance-monitoring.html">
-      <span class="qi qi-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></span>
-      <span><strong>Performance Monitoring</strong><small>Infrastructure sector review reports</small></span>
-    </a>
-    <a class="quick-card" href="public-dashboard.html">
-      <span class="qi qi-saffron"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg></span>
-      <span><strong>Public Dashboard</strong><small>Interactive portfolio analytics</small></span>
-    </a>
-    <a class="quick-card" href="https://paimana-crip.mospi.gov.in/">
-      <span class="qi qi-navy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
-      <span><strong>Add / Update Project</strong><small>For project implementing agencies</small></span>
-    </a>
+  <!-- ============ STATE MAP ============ -->
+  <section class="section" aria-labelledby="stateTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Across India</div>
+          <h2 id="stateTitle">State-wise projects</h2>
+          <p>Darker States have more projects. Hover or select a State to see its figures.</p>
+        </div>
+      </div>
+      <div class="state-wrap">
+        <div class="card map-card">
+          <svg id="homeMap" role="img" aria-label="Map of India shaded by number of projects per State"></svg>
+          <div class="legend" id="homeLegend"></div>
+        </div>
+        <div class="card state-panel" id="statePanel" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HIGH VALUE PROJECTS ============ -->
+  <section class="section alt" aria-labelledby="hvTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Flagship</div>
+          <h2 id="hvTitle">High-value projects by sector</h2>
+          <p>The largest project in each infrastructure sector, with its latest physical progress.</p>
+        </div>
+        <div class="hv-nav">
+          <button type="button" class="icon-btn" id="hvPrev" aria-label="Previous projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+          <button type="button" class="icon-btn" id="hvNext" aria-label="Next projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+        </div>
+      </div>
+      <div class="hv-track" id="hvTrack" tabindex="0" aria-label="High-value projects, scrollable list"></div>
+    </div>
   </section>
 
   <!-- ============ EXPLORE BY MINISTRY / SECTOR ============ -->
@@ -131,44 +149,6 @@
         <div class="xp-detail" id="exDetail" aria-live="polite"></div>
       </div>
       <p class="sample-note"><span class="pill pill-sample" hidden>Prototype</span>Totals for all ministries, MoRTH and Ministry of Mines match the published October 2026 figures; other ministry and sector breakdowns use sample data until connected to the PAIMANA API.</p>
-    </div>
-  </section>
-
-  <!-- ============ STATE MAP ============ -->
-  <section class="section alt" aria-labelledby="stateTitle">
-    <div class="wrap">
-      <div class="section-head">
-        <div>
-          <div class="eyebrow">Across India</div>
-          <h2 id="stateTitle">State-wise projects</h2>
-          <p>Darker States have more projects. Hover or select a State to see its figures.</p>
-        </div>
-      </div>
-      <div class="state-wrap">
-        <div class="card map-card">
-          <svg id="homeMap" role="img" aria-label="Map of India shaded by number of projects per State"></svg>
-          <div class="legend" id="homeLegend"></div>
-        </div>
-        <div class="card state-panel" id="statePanel" aria-live="polite"></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ HIGH VALUE PROJECTS ============ -->
-  <section class="section" aria-labelledby="hvTitle">
-    <div class="wrap">
-      <div class="section-head">
-        <div>
-          <div class="eyebrow">Flagship</div>
-          <h2 id="hvTitle">High-value projects by sector</h2>
-          <p>The largest project in each infrastructure sector, with its latest physical progress.</p>
-        </div>
-        <div class="hv-nav">
-          <button type="button" class="icon-btn" id="hvPrev" aria-label="Previous projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
-          <button type="button" class="icon-btn" id="hvNext" aria-label="Next projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
-        </div>
-      </div>
-      <div class="hv-track" id="hvTrack" tabindex="0" aria-label="High-value projects, scrollable list"></div>
     </div>
   </section>
 
